@@ -4,6 +4,10 @@ An agentic AI system in which an LLM (Gemini API, through function calling) inte
 
 Type a request in plain English, such as *"pick up the blue block and place it to the right of the yellow block"*. Gemini calls Python functions (tools) that look through a camera, find the colored blocks and move the arm.
 
+![The arm placing the yellow block in front of the red block after a typed request](docs/llm_pick_and_place_demo.gif)
+
+[Watch the full demo video (56 s)](docs/llm_pick_and_place_demo.mp4)
+
 ![Camera view with detected blocks and their pixel coordinates](docs/block_detection.jpg)
 *The camera tool's view: each block is detected by color and labeled with its pixel position before the arm moves.*
 
