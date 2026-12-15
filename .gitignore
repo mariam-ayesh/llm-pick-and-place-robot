@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- added Dec 2026 ---
+.env.*
+!.env.example
+*.key
+*.pem
+.DS_Store
+# camera captures and generated outputs (README images live in docs/)
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+!docs/**
+captures/
