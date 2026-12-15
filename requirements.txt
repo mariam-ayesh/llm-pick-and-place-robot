@@ -1,0 +1,5 @@
+google-genai
+numpy
+opencv-python
+pydobot
+python-dotenv
